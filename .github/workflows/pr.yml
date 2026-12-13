@@ -138,7 +138,7 @@ jobs:
           cat pr-comment.md
 
       - name: Post sticky PR comment
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: ci-report
           path: pr-comment.md
